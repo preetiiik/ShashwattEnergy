@@ -426,16 +426,6 @@ export default function AboutUs() {
                 alt="Solar panels on a modern building roof"
                 className="h-142.75 w-full rounded-[8px] object-cover shadow-[0_16px_28px_rgba(26,28,26,0.18)]"
               />
-              <div className="absolute -bottom-6 -right-4 w-56 rounded-[8px] bg-[#BA0013] p-6 text-white shadow-[0_16px_28px_rgba(186,0,19,0.22)] sm:-right-8">
-                <span className="mb-3 flex items-center gap-1 text-2xl font-extrabold">
-                  <DoubleQuoteLeft size={20} className="mb-5" />
-                  99
-                  <DoubleQuoteRight size={20} className="mb-5" />
-                </span>
-                <p className="text-[24px] leading-snug">
-                  Clean energy is an investment in tomorrow.
-                </p>
-              </div>
             </Reveal>
           </div>
         </section>

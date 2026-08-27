@@ -105,6 +105,10 @@ const promises: string[] = [
 type RequiredContactField = "fullName" | "email" | "phone" | "city";
 
 const requiredFieldMessage = "This field is required";
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const phonePattern = /^\+?[0-9\s-]{10,15}$/;
+const namePattern = /^[A-Za-z\s.'-]{2,}$/;
+const cityPattern = /^[A-Za-z\s.'-]{2,}$/;
 const inputBaseClass =
   "w-full bg-[#faf9f7] border rounded-[8px] px-4 py-3.5 text-[#1A1C1A] placeholder:text-[#5D3F3C]/20 focus:outline-none focus:ring-2";
 
@@ -132,15 +136,41 @@ export default function ContactUs() {
     if (submitting) return;
 
     const errors: Partial<Record<RequiredContactField, string>> = {};
+    const trimmedFullName = fullName.trim();
+    const trimmedEmail = email.trim();
+    const trimmedPhone = phone.trim();
+    const trimmedCity = city.trim();
 
-    if (!fullName.trim()) errors.fullName = requiredFieldMessage;
-    if (!email.trim()) errors.email = requiredFieldMessage;
-    if (!phone.trim()) errors.phone = requiredFieldMessage;
-    if (!city.trim()) errors.city = requiredFieldMessage;
+    if (!trimmedFullName) {
+      errors.fullName = requiredFieldMessage;
+    } else if (!namePattern.test(trimmedFullName)) {
+      errors.fullName = "Please enter a valid full name";
+    }
+
+    if (!trimmedEmail) {
+      errors.email = requiredFieldMessage;
+    } else if (!emailPattern.test(trimmedEmail)) {
+      errors.email = "Please enter a valid email address";
+    }
+
+    if (!trimmedPhone) {
+      errors.phone = requiredFieldMessage;
+    } else if (!phonePattern.test(trimmedPhone)) {
+      errors.phone = "Please enter a valid 10 to 15 digit phone number";
+    }
+
+    if (!trimmedCity) {
+      errors.city = requiredFieldMessage;
+    } else if (!cityPattern.test(trimmedCity)) {
+      errors.city = "Please enter a valid city name";
+    }
 
     setFieldErrors(errors);
 
-    if (Object.keys(errors).length > 0) return;
+    if (Object.keys(errors).length > 0) {
+      setSubmitError("Please correct the highlighted fields before submitting.");
+      return;
+    }
 
     setSubmitting(true);
     setSubmitError("");
@@ -152,12 +182,12 @@ export default function ContactUs() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          fullName,
-          email,
-          phone,
+          fullName: trimmedFullName,
+          email: trimmedEmail,
+          phone: trimmedPhone,
           propertyType,
-          city,
-          message,
+          city: trimmedCity,
+          message: message.trim(),
         }),
       });
 
@@ -194,7 +224,14 @@ export default function ContactUs() {
       delete next[field];
       return next;
     });
+    setSubmitError("");
   };
+
+  const RequiredAsterisk = () => (
+    <span className="text-[#BA0013]" aria-hidden="true">
+      *
+    </span>
+  );
 
   function InstagramIcon({ size = 20, className = "" }: { size?: number; className?: string }) {
     return (
@@ -422,7 +459,7 @@ export default function ContactUs() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
                       <div>
                         <label className="block text-xs font-bold tracking-widest uppercase text-[#5D3F3C] mb-2">
-                          Full Name
+                          Full Name <span className="text-[16px]"><RequiredAsterisk /></span>
                         </label>
                         <input
                           type="text"
@@ -442,7 +479,7 @@ export default function ContactUs() {
                       </div>
                       <div>
                         <label className="block text-xs font-bold tracking-widest uppercase text-[#5D3F3C] mb-2">
-                          Email Address
+                          Email Address <span className="text-[16px]"><RequiredAsterisk /></span>
                         </label>
                         <input
                           type="email"
@@ -465,7 +502,7 @@ export default function ContactUs() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
                       <div>
                         <label className="block text-xs font-bold tracking-widest uppercase text-[#5D3F3C] mb-2">
-                          Phone Number
+                          Phone Number <span className="text-[16px]"><RequiredAsterisk /></span>
                         </label>
                         <input
                           type="tel"
@@ -503,7 +540,7 @@ export default function ContactUs() {
 
                     <div className="mb-5">
                       <label className="block text-xs font-bold tracking-widest uppercase text-[#5D3F3C] mb-2">
-                        City
+                        City <span className="text-[16px]"><RequiredAsterisk /></span>
                       </label>
                       <input
                         type="text"

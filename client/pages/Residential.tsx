@@ -176,7 +176,7 @@ export default function Residential() {
             },
             {
               icon: Warehouse,
-              title: "Solar Roof",
+              title: "Solar-on-Roof",
               description:
                 "Integrated solar panels that serve as your building's actual roofing material.",
             },
@@ -634,13 +634,13 @@ export default function Residential() {
                 <div className="px-20 py-6">
                   Performance Warranty – <span className="font-bold">30 Years</span>
                   <br />
-                  Product Warranty – 12 years
+                  Product Warranty – 12 Years
                 </div>
 
                 <div className="px-44 py-6">
                   Performance Warranty - <span className="font-bold">30 Years</span>
                   <br />
-                  Product Warranty - 12 years
+                  Product Warranty - 12 Years
                 </div>
               </div>
 
@@ -880,7 +880,7 @@ export default function Residential() {
                   <p className="text-[14px] leading-normal text-[#5D3F3C]">
                     Performance Warranty - <span className="font-bold">30 Years</span>
                     <br />
-                    Product Warranty - 12 years
+                    Product Warranty - 12 Years
                   </p>
                 </div>
 
@@ -892,7 +892,7 @@ export default function Residential() {
                   <p className="text-[14px] leading-normal text-[#5D3F3C]">
                     Performance Warranty - <span className="font-bold">30 Years</span>
                     <br />
-                    Product Warranty - 12 years
+                    Product Warranty - 12 Years
                   </p>
                 </div>
               </div>

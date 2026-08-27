@@ -42,7 +42,7 @@ export default function EVCharging() {
         "30 kW to 60 kW High-Speed DC fast chargers for highway hubs, public charging corridors, and commercial fleet operations.",
       image: "/ev3.webp",
       icon: Gauge,
-      features: "High Speed  •  Powerful  •  Future-Ready",
+      features: "High-Speed  •  Powerful  •  Future-Ready",
     },
   ];
 

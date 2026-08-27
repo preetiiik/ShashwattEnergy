@@ -358,7 +358,7 @@ export default function PMSuryaGharYojana() {
               Eligibility Criteria
             </h2>
 
-            <div className="mt-12 space-y-6">
+            <div className="mt-12 space-y-8">
               {[
                 "Indian citizen with valid residency status",
                 "Owner of a house with a suitable rooftop for solar",
@@ -385,7 +385,7 @@ export default function PMSuryaGharYojana() {
             <img
               src="/criteria.webp"
               alt="PM Surya Ghar solar eligibility illustration"
-              className="h-60 w-full rounded-[6px] object-cover object-center md:h-60"
+              className="h-60 w-full rounded-[6px] object-cover object-center md:h-65"
             />
           </div>
         </div>

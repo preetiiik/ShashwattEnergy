@@ -180,7 +180,7 @@ export default function Commercial() {
             },
             {
               icon: Warehouse,
-              title: "Solar Roof",
+              title: "Solar-on-Roof",
               description:
                 "Integrated solar panels that serve as your building's actual roofing material.",
             },
