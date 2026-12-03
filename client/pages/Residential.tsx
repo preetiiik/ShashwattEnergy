@@ -156,7 +156,7 @@ export default function Residential() {
       <section className="bg-[#faf9f7] py-14 md:py-28 pt-16 lg:pt-28">
         <div className="mx-auto max-w-7xl px-8 text-center md:px-0">
           <h2 className="text-[34px] font-bold leading-tight text-[#1A1C1A] md:text-[40px]">
-            Type of <span className="text-[#BA0013]">Roofs/Installations</span>
+            Types of <span className="text-[#BA0013]">Roofs and Solar Installations</span>
           </h2>
         </div>
 
@@ -454,8 +454,8 @@ export default function Residential() {
               </h3>
 
               <p className="mt-5 max-w-125 text-[18px] leading-[1.55] text-[#5D3F3C]">
-                Affordable solar panels with string inverter optimized for
-                your home electricity needs
+                Affordable solar panels with a string inverter, optimized for
+                your home's electricity needs.
               </p>
 
               <div className="mt-9 space-y-6">
@@ -517,7 +517,7 @@ export default function Residential() {
                 <div className="flex gap-4">
                   <span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-[#BA0013]" />
                   <p className="max-w-125 text-[16px] leading-[1.45] text-[#1A1C1A]">
-                    Premium materials used - in structure, wires and everything else
+                    Premium-quality mounting structures, wiring and electrical components.
                   </p>
                 </div>
 
@@ -531,8 +531,7 @@ export default function Residential() {
                 <div className="flex gap-4">
                   <span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-[#BA0013]" />
                   <p className="max-w-125 text-[16px] leading-[1.45] text-[#1A1C1A]">
-                    Modular system - any number of panels can be added or
-                    replaced as required
+                    Additional panels can be installed based on system capacity.
                   </p>
                 </div>
 
@@ -546,7 +545,7 @@ export default function Residential() {
                 <div className="flex gap-4">
                   <span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-[#BA0013]" />
                   <p className="max-w-125 text-[16px] leading-[1.45] text-[#1A1C1A]">
-                    Monitoring can be viewed through mobile
+                    Monitor your solar system through a mobile app.
                   </p>
                 </div>
               </div>
@@ -1164,8 +1163,7 @@ export default function Residential() {
             </h2>
 
             <p className="mx-auto mt-4 max-w-135 text-[18px] leading-[1.55] text-[#5D3F3C]">
-              Solar panels with the latest technology combined with microinverters for
-              higher generation and long lasting systems
+              Explore solar installation solutions for residential rooftops, apartments and parking spaces.
             </p>
           </div>
 

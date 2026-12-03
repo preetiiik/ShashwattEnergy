@@ -142,7 +142,7 @@ export default function Commercial() {
         <div className="relative z-10 mx-auto flex min-h-115 max-w-7xl items-center px-8 pt-36 lg:pt-24 md:min-h-140 md:px-0 lg:min-h-138.5">
           <div className="max-w-185">
             <span className="inline-flex rounded-full bg-[#FFDAD8] px-5 py-2 text-[16px] font-medium uppercase leading-none tracking-normal text-[#341010]">
-              Raising Homes
+              Commercial Solar Solutions
             </span>
 
             <h1 className="mt-8 text-[42px] font-bold leading-[1.05] tracking-normal text-white sm:text-[56px] lg:text-[56px]">
@@ -160,7 +160,7 @@ export default function Commercial() {
       <section className="bg-[#faf9f7] py-14 md:py-28 pt-16 lg:pt-28">
         <div className="mx-auto max-w-7xl px-8 text-center md:px-0">
           <h2 className="text-[34px] font-bold leading-tight text-[#1A1C1A] md:text-[40px]">
-            Type of <span className="text-[#BA0013]">Roofs/Installations</span>
+            Types of <span className="text-[#BA0013]">Roofs and Solar Installations</span>
           </h2>
         </div>
 
@@ -292,7 +292,7 @@ export default function Commercial() {
                 },
                 {
                   icon: Shield,
-                  text: "Rust-free – galvanized iron pipes are used for the structure",
+                  text: "Corrosion-resistant – galvanized iron pipes are used for the structure",
                 },
                 {
                   icon: TrendingUp,
@@ -468,7 +468,7 @@ export default function Commercial() {
             </Link>
 
             <Link
-              to="/pm-surya-ghar"
+              to="/contact"
               className="flex min-h-34 items-center gap-9 rounded-lg border border-[#D9D5D0] bg-white px-11 py-8 transition hover:border-[#BA0013]/40"
             >
               <span className="flex h-18 w-18 shrink-0 items-center justify-center rounded-full bg-[#FCE3E7] text-[#BA0013]">
@@ -477,10 +477,10 @@ export default function Commercial() {
 
               <span>
                 <span className="block text-[24px] font-semibold leading-tight text-[#1A1C1A]">
-                  PM Surya Ghar
+                  Commercial Solar Consultation
                 </span>
                 <span className="mt-3 block max-w-70 text-[16px] leading-[1.45] text-[#5D3F3C]">
-                  1 kW – ₹30,000; 2 kW – ₹60,000; <br />3 kW – ₹78,000
+                  Explore solar solutions and electricity savings for your business.
                 </span>
               </span>
             </Link>

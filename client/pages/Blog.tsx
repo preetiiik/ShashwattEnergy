@@ -299,8 +299,7 @@ export default function Blog() {
               A Brighter Way to Think About Energy
             </h2>
             <p className="mb-8 max-w-140 text-[16px] leading-[1.45] text-[#5D3F3C]">
-              Explore practical insights, solar innovations, industry updates, and helpful guides
-              to make smarter decisions about clean energy for your home, business, or community.
+              Discover solar technologies, installation tips, cost-saving strategies and the latest industry updates.
             </p>
             <a
               href="#articles"

@@ -179,13 +179,13 @@ const livingSpaces = [
     Icon: Building,
   },
   {
-    title: "Warehouse",
+    title: "Warehouses",
     desc: "Reliable solar power for efficient and sustainable warehouse operations.",
     image: "/warehouse.webp",
     Icon: Building2,
   },
   {
-    title: "Commercials",
+    title: "Commercial Buildings",
     desc: "Smart solar solutions for energy-efficient commercial spaces.",
     image: "/commercials.webp",
     Icon: Building2,
@@ -602,15 +602,16 @@ export default function Index() {
         >
 
           <div
-            className="relative mt-16 sm:mt-20 md:mt-24 lg:mt-40 min-h-100 sm:min-h-105 md:min-h-112.5 lg:min-h-97.5 max-w-full lg:max-w-210"
+            className="relative grid mt-16 sm:mt-20 md:mt-24 lg:mt-40 min-h-100 sm:min-h-105 md:min-h-112.5 lg:min-h-97.5 max-w-full lg:max-w-210"
           >
 
             {heroSlides.map((slide, index) => (
               <div
                 key={slide.title}
-                className={`transition-all duration-700 ease-out ${activeHeroSlide === index
-                  ? "relative translate-y-0 opacity-100"
-                  : "pointer-events-none absolute translate-y-8 opacity-0"
+                aria-hidden={activeHeroSlide !== index}
+                className={`col-start-1 row-start-1 ${activeHeroSlide === index
+                  ? "z-10 opacity-100"
+                  : "pointer-events-none invisible opacity-0"
                   }`}
               >
 
@@ -635,6 +636,7 @@ export default function Index() {
 
                   <Link
                     to={slide.primaryLink}
+                    tabIndex={activeHeroSlide === index ? 0 : -1}
                     className="rounded-full bg-[#FFDAD8] px-5 py-2.5 sm:px-6 sm:py-3 text-[16px] sm:text-[15px] md:text-[16px] font-regular text-[#341010] transition hover:bg-white"
                   >
                     {slide.primaryLabel}
@@ -642,6 +644,7 @@ export default function Index() {
 
                   <Link
                     to={slide.secondaryLink}
+                    tabIndex={activeHeroSlide === index ? 0 : -1}
                     className="rounded-full border border-[#FFDAD8] px-5 py-2.5 sm:px-6 sm:py-3 text-[16px] sm:text-[15px] md:text-[16px] font-regular text-white transition hover:bg-[#FFDAD8] hover:text-[#341010]"
                   >
                     {slide.secondaryLabel}
@@ -820,7 +823,7 @@ export default function Index() {
                 3,000+ kW
               </h3>
               <p className="text-[16px] font-semibold uppercase tracking-[2px] text-[#5D3F3C]">
-                Solar Installation
+                Installed Solar Capacity
               </p>
             </div>
 
@@ -875,7 +878,7 @@ export default function Index() {
                 className="absolute -left-23.75 top-0 z-10 hidden rounded-lg border border-[#E7BDB8BD]/74 bg-[#F4F3F1] px-10 py-7 text-center shadow-[0_18px_45px_rgba(39,31,25,0.18)] md:block"
               >
                 <p className="text-[40px] font-bold leading-none text-[#BA0013]">
-                  30Y
+                  30-Year
                 </p>
 
                 <p className="mt-5 whitespace-nowrap text-[16px] text-[#5D3F3C]">
@@ -1272,7 +1275,7 @@ export default function Index() {
             <div className="flex items-start justify-start gap-9 pt-3 text-center md:justify-end md:pt-18">
               <div>
                 <p className="mb-2 text-[20px] lg:text-[16px] leading-none text-[#BA0013]">
-                  30Y
+                  30-Year
                 </p>
                 <p className="text-[20px] lg:text-[16px] leading-tight text-[#5D3F3C]">
                   Warranty
@@ -1371,8 +1374,8 @@ export default function Index() {
         <div className="mx-auto max-w-7xl px-8 lg:px-0">
           <div className="text-center">
             <h2 className="text-[34px] font-bold leading-tight text-[#1A1C1A] md:text-[40px]">
-              Tailored Solutions for{" "}
-              <span className="text-[#93000D]">Every Living Space</span>
+              Tailored Solar Solutions for {" "}
+              <span className="text-[#93000D]">Every Space</span>
             </h2>
             <p className="mx-auto mt-4 max-w-150 text-[16px] lg:text-[18px] leading-[1.45] text-[#5D3F3C]">
               From individual bungalows to sprawling housing societies, we have the
@@ -1527,7 +1530,7 @@ export default function Index() {
 
                     <Link
                       to={`/blog/${post.slug}`}
-                      className="inline-flex items-center gap-2 text-[16px] text-[#BA0013] transition duration-700 group-hover:text-[#FF2D3F]"
+                      className="inline-flex items-center gap-2 text-[16px] text-[#BA0013] transition duration-700 group-hover:text-white"
                     >
                       Read Article
                       <ArrowRight size={18} />

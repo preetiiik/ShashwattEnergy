@@ -74,9 +74,10 @@ const contactDetails: ContactDetail[] = [
   {
     icon: Phone,
     label: "Call Us",
-    value: "+91 78295 75683 / +91 99729 75683",
+    value: "+91 76195 75683 / +91 95916 75683",
     links: [
-      { text: "+91 78295 75683", href: "tel:+917829575683" },
+      { text: "+91 76195 75683", href: "tel:+917619575683" },
+      { text: "+91 95916 75683", href: "tel:+919591675683" },
     ],
   },
   {

@@ -195,7 +195,7 @@ export default function PMSuryaGharYojana() {
         <div className="mx-auto max-w-7xl px-8 md:px-0">
           <div className="mx-auto max-w-178 text-center">
             <h2 className="text-[30px] font-bold leading-tight text-[#1A1C1A] md:text-[40px]">
-              What This Scheme Helps You Do?
+              What Does This Scheme Help You Do?
             </h2>
             <p className="mx-auto mt-4 max-w-150 text-[16px] leading-[1.45] text-[#5D3F3C]">
               Modernizing your energy consumption while significantly reducing
@@ -227,7 +227,7 @@ export default function PMSuryaGharYojana() {
                 icon: Leaf,
                 title: "Move to Clean Energy",
                 description:
-                  "Contribute to India's sustainable future with zero-emission technology.",
+                  "Contribute to India's sustainable future with clean, renewable solar energy.",
               },
             ].map(({ icon: Icon, title, description }) => (
               <article
@@ -362,7 +362,7 @@ export default function PMSuryaGharYojana() {
               {[
                 "Indian citizen with valid residency status",
                 "Owner of a house with a suitable rooftop for solar",
-                "Valid active electricity connection in the same premises",
+                "A valid, grid-connected residential electricity connection at the same premises.",
                 "No prior government solar subsidy availed for the same location",
               ].map((item) => (
                 <div

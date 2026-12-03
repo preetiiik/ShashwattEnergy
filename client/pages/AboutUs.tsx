@@ -144,13 +144,13 @@ export default function AboutUs() {
     {
       icon: Sun,
       title: "Outstanding Efficiency",
-      desc: "Our modules deliver reliable power generation and consistent performance across varying weather and light conditions.",
+      desc: "Designed to generate more solar energy efficiently.",
       bg: "bg-[#f1f0ee]",
     },
     {
       icon: CloudRain,
-      title: "Excellent Low Light Performance",
-      desc: "Our modules are designed to deliver reliable power generation under varying weather and light conditions.",
+      title: "Excellent Low-Light Performance",
+      desc: "Designed to generate energy even during cloudy weather.",
       bg: "bg-white",
     },
     {
@@ -186,12 +186,12 @@ export default function AboutUs() {
   ];
 
   const projects: ProjectItem[] = [
-    { img: project1, title: "Residential Rooftop", subtitle: "Residential Rooftop – 5 kW Solar Installation", location: "Hubballi, Karnataka" },
-    { img: project2, title: "Residential Rooftop", subtitle: "Residential Rooftop – 3 kW Solar Installation", location: "Hubballi, Karnataka" },
-    { img: project3, title: "Residential Rooftop", subtitle: "Residential Rooftop – 6 kW Solar Installation", location: "Hubballi, Karnataka" },
-    { img: project4, title: "Industrial Complex", subtitle: "Industrial Complex – 100 kW Solar Farm", location: "Hubballi, Karnataka" },
-    { img: project5, title: "Commercial Building", subtitle: "Commercial Building – 25 kW Rooftop System", location: "Hubballi, Karnataka" },
-    { img: project6, title: "Commercial Building", subtitle: "Commercial Building – 50 kW Solar Array", location: "Hubballi, Karnataka" },
+    { img: project1, title: "Residential Rooftop", subtitle: "5 kW Solar Installation", location: "Hubballi, Karnataka" },
+    { img: project2, title: "Residential Rooftop", subtitle: "3 kW Solar Installation", location: "Hubballi, Karnataka" },
+    { img: project3, title: "Residential Rooftop", subtitle: "6 kW Solar Installation", location: "Hubballi, Karnataka" },
+    { img: project4, title: "Industrial Complex", subtitle: "100 kW Solar Farm", location: "Hubballi, Karnataka" },
+    { img: project5, title: "Commercial Building", subtitle: "25 kW Rooftop System", location: "Hubballi, Karnataka" },
+    { img: project6, title: "Commercial Building", subtitle: "50 kW Solar Array", location: "Hubballi, Karnataka" },
   ];
 
   const [menuOpen, setMenuOpen] = useState(false);
